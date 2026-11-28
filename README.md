@@ -78,8 +78,7 @@ Ruang lingkup tersebut meliputi:
 | 13 | Surat Keputusan Panitia | Pengelolaan informasi surat keputusan panitia beserta dokumen PDF. |
 | 14 | Surat Keputusan Hasil | Modul pengelolaan surat keputusan hasil yang masih memerlukan pengembangan lebih lanjut. |
 | 15 | Manajemen User | Pengelolaan akun, data pengguna, peran, dan status akun. |
-| 16 | Help Desk | Penyediaan tautan panduan penggunaan dan FAQ sistem. |
-| 17 | Modul Mitra | Ruang lingkup pengelolaan penilaian dan blacklist mitra yang masih memerlukan pengembangan lebih lanjut. |
+| 16 | Bantuan | Penyediaan tautan panduan penggunaan dan FAQ sistem. |
 
 **Implementation Note:** Tidak seluruh modul pada tabel di atas dapat dianggap selesai. Fungsi yang masih berupa placeholder, belum terintegrasi, atau belum diuji harus dinyatakan sesuai status implementasinya.
 
